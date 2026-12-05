@@ -1,0 +1,80 @@
+{
+  "updated": "2026-12-05",
+  "date": "2026-12-05",
+  "slug": "blog/uk-vat-registration-threshold-90000",
+  "type": "post",
+  "title": "UK VAT Registration Threshold £90,000: What to Do",
+  "description": "UK VAT registration threshold is £90,000. How taxable turnover is counted, the 30-day rule, late registration risks, and when an accountant is worth hiring.",
+  "h1": "UK VAT registration threshold: when to register and when to get help",
+  "eyebrow": "Guide · Accounting & tax",
+  "intro": "Growing sales are good news, until a business crosses the line at which HMRC expects it to register for VAT. Miss the deadline and you can owe VAT on sales you never charged it on. This guide explains the UK registration threshold, how taxable turnover is worked out, the timing rules, and the points where a UK-qualified accountant earns their fee. Position as of December 2026, based on GOV.UK guidance. General information, not tax advice; check with HMRC or an adviser for your situation.",
+  "image": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Cambridge%2C_Market_trader%27s_stall_-_geograph.org.uk_-_7534015.jpg/1920px-Cambridge%2C_Market_trader%27s_stall_-_geograph.org.uk_-_7534015.jpg",
+    "alt": "A market trader's stall with rows of bagged dried fruit, nuts and loose-leaf tea under a green banner",
+    "credit": "Michael Garlick / CC BY-SA 2.0",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Cambridge,_Market_trader%27s_stall_-_geograph.org.uk_-_7534015.jpg"
+  },
+  "keywords": [
+    "vat registration threshold uk",
+    "vat threshold 90000",
+    "when to register for vat",
+    "uk vat threshold 2026",
+    "vat taxable turnover",
+    "register for vat 30 days",
+    "voluntary vat registration",
+    "late vat registration penalty",
+    "do i need to register for vat",
+    "vat for small business uk accountant"
+  ],
+  "cardText": "The £90,000 UK VAT threshold, what counts as taxable turnover, the 30-day rules and when to bring in an accountant.",
+  "sections": [
+    {
+      "h2": "What is the UK VAT registration threshold?",
+      "html": "<p>According to GOV.UK, you must register for VAT if your <strong>VAT taxable turnover</strong> for the last 12 months goes over <strong>£90,000</strong>, or if you expect it to go over £90,000 in the next 30 days alone (as of December 2026). Businesses established outside the UK that supply goods or services to the UK must register regardless of turnover. The thresholds are set by the government and can change, so confirm the figure on GOV.UK before relying on it.</p><p>The test is rolling. It looks at the total of any 12 months ending now, not your financial year, so a quiet start followed by a strong autumn can tip you over mid-year.</p>"
+    },
+    {
+      "h2": "What counts as taxable turnover?",
+      "html": "<p>GOV.UK defines taxable turnover as the total value of everything you sell that is not VAT exempt or outside the scope of VAT. It includes:</p><ul><li>standard-rated, reduced-rated and <strong>zero-rated</strong> sales (zero-rated sales count even though no VAT is charged)</li><li>goods you hire or loan to customers</li><li>business goods used for personal reasons, bartered, part-exchanged or given as gifts</li><li>services you receive from overseas businesses under the reverse charge, and goods and services under the domestic reverse charge</li></ul><p>VAT-exempt and out-of-scope sales are left out. If everything you sell is exempt or out of scope, you do not need to register. The split between categories is where mistakes happen, so if your products or services are mixed, ask an adviser to classify them rather than guessing.</p>"
+    },
+    {
+      "h2": "The 30-day deadlines",
+      "html": "<p>There are two triggers, and each has its own timetable (GOV.UK):</p><ul><li><strong>Turnover went over £90,000 in the last 12 months:</strong> register within 30 days of the end of the month in which you went over. Your VAT registration takes effect from the first day of the second month after you went over.</li><li><strong>You expect to go over £90,000 in the next 30 days:</strong> register by the end of that 30-day period. Your effective date is the day you realised turnover would exceed the threshold.</li></ul><p>Put a monthly check in your diary that adds up the last 12 months of sales. A bookkeeper can run this report for you each month: see our guides to <a href=\"/bookkeeping/\">bookkeeping</a> and <a href=\"/blog/bookkeeper-vs-accountant-vs-fractional-cfo/\">bookkeeper vs accountant vs fractional CFO</a>.</p>"
+    },
+    {
+      "h2": "What happens if you register late?",
+      "html": "<p>GOV.UK says that if you register late you must pay VAT on the sales you made since you should have registered, and you might also face a penalty depending on how much you owe and how late you are. In practice that can mean paying VAT out of your own margin because you did not add it to earlier invoices. Customers who are not VAT-registered usually cannot reclaim it, so you may not be able to ask them for the difference. This is the strongest argument for checking the figures early rather than at year end.</p>"
+    },
+    {
+      "h2": "Should you register voluntarily below £90,000?",
+      "html": "<p>You can register even if your turnover is under the threshold (GOV.UK). Some businesses do so because they sell mainly to other VAT-registered firms and want to reclaim VAT on their costs; others prefer to stay unregistered so prices stay lower for consumers. Whether registration helps depends on who your customers are, how much VAT you pay on purchases, and how you would handle the extra record-keeping. Model both options before choosing: an accountant can do this quickly, and our <a href=\"/tax-advisory/\">tax advisory page</a> explains what advisers cover.</p>"
+    },
+    {
+      "h2": "When is an accountant worth hiring for VAT?",
+      "html": "<p>Consider help if you are close to the threshold, sell a mix of VAT treatments, trade across borders, or are unsure whether a sale is exempt, zero-rated or standard-rated. Ask any adviser about their experience with businesses like yours, who files the returns, how errors are handled and what is included in the fee. Our guides to <a href=\"/accounting/\">accounting services</a> and <a href=\"/blog/how-to-choose-an-accountant/\">how to choose an accountant</a> list the questions to ask, and the <a href=\"/free-tools/\">free tools</a> include a project brief builder to turn your needs into a request for quotes. Our <a href=\"/blog/making-tax-digital-income-tax-accountant/\">Making Tax Digital guide</a> covers the separate income tax rules.</p>"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What is the VAT registration threshold in the UK?",
+      "a": "£90,000 of VAT taxable turnover over the last 12 months, or an expectation of exceeding £90,000 in the next 30 days, according to GOV.UK as of December 2026."
+    },
+    {
+      "q": "Does turnover include sales that carry no VAT?",
+      "a": "Zero-rated sales count towards the threshold even though they carry 0% VAT. Exempt and out-of-scope sales do not count, according to GOV.UK."
+    },
+    {
+      "q": "How long do I have to register once I go over the threshold?",
+      "a": "Within 30 days of the end of the month in which you went over. Registration is effective from the first day of the second month after you went over."
+    },
+    {
+      "q": "Can I register for VAT before I reach the threshold?",
+      "a": "Yes. GOV.UK says you can register voluntarily even if your turnover is below the threshold."
+    }
+  ],
+  "related": ["accounting", "tax-advisory", "bookkeeping"],
+  "sources": [
+    {"title": "Register for VAT (GOV.UK)", "url": "https://www.gov.uk/register-for-vat"},
+    {"title": "How to register for VAT (GOV.UK)", "url": "https://www.gov.uk/vat-registration/how-to-register"},
+    {"title": "Work out your VAT taxable turnover (GOV.UK)", "url": "https://www.gov.uk/vat-registration/calculate-turnover"}
+  ]
+}
