@@ -1,0 +1,85 @@
+{
+  "updated": "2026-12-08",
+  "date": "2026-12-08",
+  "slug": "blog/how-to-hire-an-seo-agency",
+  "type": "post",
+  "title": "How to Hire an SEO Agency: Questions and Red Flags",
+  "description": "How to hire an SEO agency or consultant: what they do, 8 questions to ask, red flags such as ranking guarantees, and how to protect access to your site.",
+  "h1": "How to hire an SEO agency (and avoid the red flags)",
+  "eyebrow": "Guide · Digital marketing",
+  "intro": "Search engine optimisation (SEO) can bring steady, free traffic to your website, but the industry is full of vague promises. This guide covers whether you need an SEO at all, what a good one does, the questions worth asking before you sign, the warning signs that Google itself lists, and how to protect your site while the work is done. It applies in the US, UK, EU and elsewhere. Position as of December 2026.",
+  "image": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Desk-laptop-notebook-pen_%2823958719819%29.jpg/1920px-Desk-laptop-notebook-pen_%2823958719819%29.jpg",
+    "alt": "A desk with an open laptop, a notebook and a pen",
+    "credit": "www.Pixel.la Free Stock Photos / CC0",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Desk-laptop-notebook-pen_(23958719819).jpg"
+  },
+  "keywords": [
+    "how to hire an seo agency",
+    "hiring an seo consultant",
+    "seo agency questions to ask",
+    "seo red flags",
+    "do i need an seo agency",
+    "guaranteed google rankings",
+    "seo agency vs freelancer",
+    "how to choose an seo company",
+    "seo audit what to expect",
+    "seo contract tips"
+  ],
+  "cardText": "Do you need an SEO? What they do, the questions to ask and the red flags Google warns about, including ranking guarantees.",
+  "sections": [
+    {
+      "h2": "Do you need an SEO agency at all?",
+      "html": "<p>Google's own guidance is refreshingly honest: it costs nothing to appear in organic search results, and if you run a small local business you can probably do much of the work yourself. Google suggests reading its SEO starter guide before deciding. Hiring help makes more sense when you have a larger or more technical site, a migration or redesign coming up, an international audience, or simply no time to do it properly.</p><p>If you are still choosing between agency types, our guide to <a href=\"/digital-marketing/\">digital marketing services</a> compares what you can outsource, and the <a href=\"/blog/how-to-write-a-website-design-brief/\">website design brief</a> guide helps if a new site is part of the plan.</p>"
+    },
+    {
+      "h2": "What an SEO can actually do for you",
+      "html": "<p>According to Google, SEOs and other agencies commonly provide services such as:</p><ul><li><strong>Reviewing your site</strong> and recommending improvements (an audit).</li><li><strong>Content development</strong>, helping you publish pages people actually search for.</li><li><strong>Technical advice</strong> on hosting, redirects, error pages and how JavaScript is used.</li></ul><p>What they cannot do is control Google. Rankings depend on search engines' own systems, your competitors and the quality of your site, which is why promises of results need scrutiny.</p>"
+    },
+    {
+      "h2": "Questions to ask before you hire",
+      "html": "<p>Google suggests interviewing a potential SEO and asking questions such as:</p><ol><li>Can you show me examples of your previous work and share some success stories?</li><li>Do you follow the Google Search Essentials?</li><li>What kind of results do you expect, and in what timeframe? How do you measure success?</li><li>Do you have experience in my industry, my country or city, and with international sites?</li><li>How will we communicate, and will you tell me every change you make to my site?</li></ol><p>Add three of your own: <strong>who will actually do the work</strong> (the pitch team or a junior?), <strong>what the contract length and notice period are</strong>, and <strong>what you will receive each month</strong>. Then check references: ask past clients whether the SEO gave useful service, was easy to work with and produced positive results.</p>"
+    },
+    {
+      "h2": "Red flags: guarantees, secrecy and spam",
+      "html": "<p>Google's guidance lists several warning signs:</p><ul><li><strong>Guaranteed rankings.</strong> No one can guarantee a number one ranking on Google, and Google also warns about claims of a special relationship with it. If someone guarantees first place, find someone else.</li><li><strong>Being asked to link to the SEO</strong> from your site. You should never have to.</li><li><strong>A secretive plan.</strong> Be careful if a company will not clearly explain what it intends to do.</li><li><strong>Unsolicited emails</strong> from SEO firms, which deserve the same scepticism as other spam.</li><li><strong>Submission to thousands of search engines</strong>, which Google describes as typically useless.</li></ul><p>Remember that you are responsible for the actions of any company you hire, so make sure you know exactly how it intends to help.</p>"
+    },
+    {
+      "h2": "Protect your site and set clear terms",
+      "html": "<p>For an audit, Google advises granting only read access to Search Console, not write access, at that stage. Good practice beyond that includes:</p><ul><li><strong>Keep ownership</strong> of your domain, hosting, analytics and Search Console accounts, and give the agency user access rather than handing over the main login.</li><li><strong>Ask for a written scope</strong>: deliverables, reporting, who approves changes, and what happens at the end of the contract.</li><li><strong>Agree how success is measured</strong> in terms you control, such as organic visits, leads and enquiries from search, rather than rankings alone.</li><li><strong>Ask for a changes log</strong> so any edit to your site can be reversed.</li></ul><p>If you want quotes from several providers, you can <a href=\"/free-tools/project-brief-builder/?service=digital-marketing\">build a project brief</a> first so every agency prices the same work.</p>"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can an SEO guarantee a first-page ranking on Google?",
+      "a": "No. Google says no one can guarantee a number one ranking, and that if someone does, you should find another provider."
+    },
+    {
+      "q": "How much access should an SEO agency get to my website?",
+      "a": "Start with the minimum. For an audit, Google advises read-only access to Search Console. Keep ownership of your domain, hosting and analytics accounts and give agencies their own user logins."
+    },
+    {
+      "q": "How do I check an SEO agency's track record?",
+      "a": "Ask for examples of previous work and success stories, then contact past clients to ask whether the service was useful, easy to work with and produced positive results."
+    }
+  ],
+  "related": [
+    "digital-marketing",
+    "web-design",
+    "blog/how-to-write-a-website-design-brief"
+  ],
+  "sources": [
+    {
+      "title": "Google Search Central: Do you need an SEO expert?",
+      "url": "https://developers.google.com/search/docs/fundamentals/do-i-need-seo"
+    },
+    {
+      "title": "Google Search Central: Search Essentials",
+      "url": "https://developers.google.com/search/docs/essentials"
+    },
+    {
+      "title": "Google Search Central: SEO starter guide",
+      "url": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide"
+    }
+  ]
+}
