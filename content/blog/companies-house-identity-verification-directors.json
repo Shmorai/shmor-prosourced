@@ -1,0 +1,82 @@
+{
+  "title": "Companies House ID Verification: What Directors Must Do",
+  "description": "Companies House identity verification is now a legal requirement for UK directors and PSCs. How to verify, what ID you need and when to ask an accountant.",
+  "h1": "Companies House identity verification: what directors and PSCs must do",
+  "eyebrow": "Guide · Company formation",
+  "intro": "Since 18 November 2025, people who run or control UK companies have had to verify their identity with Companies House. GOV.UK now says the 12-month transition period has passed, so this is no longer something to put off. Here is who is affected, the routes to verify, and where a professional can help. General information, not legal or tax advice. Position as of December 2026.",
+  "cardText": "Who must verify their identity at Companies House, the ways to do it, and when to use an accountant or other professional.",
+  "keywords": [
+    "companies house identity verification",
+    "companies house id verification directors",
+    "verify identity companies house",
+    "psc identity verification",
+    "gov.uk one login companies house",
+    "acsp companies house",
+    "director id verification deadline",
+    "companies house verification accountant",
+    "identity verification uk company director",
+    "companies house verification passport"
+  ],
+  "sections": [
+    {
+      "h2": "Who has to verify their identity?",
+      "html": "<p>GOV.UK says identity verification is a legal requirement for <strong>directors and people with significant control (PSCs)</strong> of UK companies. The requirement started on 18 November 2025. That date was the start of a 12-month transition period, not a deadline, and GOV.UK's guidance now states that the transition period has passed.</p><p>Companies must make sure all of their directors and PSCs verify by their due dates. Your own due date can depend on your role and when you were appointed, so check the Companies House guidance for your situation rather than assuming one date fits everyone.</p>"
+    },
+    {
+      "h2": "How to verify your identity",
+      "html": "<p>GOV.UK sets out three main routes:</p><ul><li><strong>Online with GOV.UK One Login.</strong> You need a biometric passport from any country or a UK photo driving licence (full or provisional), your current address, the year you moved in, and a GOV.UK One Login account. Expired passports are not accepted; expired DVLA driving licences are accepted if they expired within the last 90 days.</li><li><strong>Without photo ID.</strong> You may be able to verify using bank or building society details, your National Insurance number and security questions, or in person at the Post Office after first entering your photo ID details on the service.</li><li><strong>Through an authorised corporate service provider (ACSP).</strong> An accountant, solicitor or other professional supervised for anti-money-laundering and registered with Companies House can verify you. GOV.UK lists registered ACSPs.</li></ul><p>Your verified identity is linked to your GOV.UK One Login, and each email address can only be used to verify one identity. As of 7 December 2026, GOV.UK One Login no longer supports UK biometric residence permits, biometric residence cards or Frontier Worker permits, so non-UK nationals should check the current list of accepted documents before starting.</p>"
+    },
+    {
+      "h2": "When an accountant or other professional can help",
+      "html": "<p>Many owners will find the online route takes a few minutes. A professional is worth considering if you are based abroad, lack the accepted ID, manage several companies, or want a single firm to keep track of due dates across a group.</p><p>If you already use an accountant, ask whether they are a registered ACSP and what they charge. Our guides to <a href=\"/blog/how-to-choose-an-accountant/\">choosing an accountant</a> and the <a href=\"/accounting/\">accounting</a> and <a href=\"/legal-services/\">legal services</a> pages explain what to ask. Any fees are set by the provider, so compare quotes.</p>"
+    },
+    {
+      "h2": "Setting up a new company? Plan for ID verification",
+      "html": "<p>If you are about to incorporate, build verification into your checklist: every director and PSC needs to be identified, and having ID ready avoids delays. Our <a href=\"/company-formation/\">company formation</a> page covers the wider steps, and a formation agent can advise on how verification fits into the process.</p><p>For overseas founders using UK companies, plan the documents early. Passport validity and the biometric requirement matter, and your home-country documents may or may not be accepted. Check GOV.UK before you rely on a given document.</p>"
+    },
+    {
+      "h2": "A short checklist",
+      "html": "<ul><li>List every director and PSC of each of your companies.</li><li>Check each person's due date and whether they have already verified.</li><li>Gather accepted photo ID and your address details.</li><li>Use a separate email address for each person's One Login account.</li><li>Keep records of who has verified and when.</li><li>Use Companies House webchat (Monday to Friday, 8:30am to 6pm, excluding public holidays) for questions; it cannot take payments or attachments.</li></ul>"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is Companies House ID verification mandatory?",
+      "a": "Yes. GOV.UK says identity verification is a legal requirement for directors and PSCs, starting on 18 November 2025 with a 12-month transition period that has now passed."
+    },
+    {
+      "q": "Can I verify my identity without a passport or driving licence?",
+      "a": "Possibly. GOV.UK says you may be able to verify with bank or building society details plus your National Insurance number and security questions, or in person at the Post Office once you have entered your photo ID details."
+    },
+    {
+      "q": "Can my accountant verify my identity for me?",
+      "a": "Yes, if they are an authorised corporate service provider (ACSP): an AML-supervised professional registered with Companies House. GOV.UK lists registered ACSPs."
+    },
+    {
+      "q": "Can two people share one email address for verification?",
+      "a": "No. GOV.UK says each email address can only be used to verify one identity."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Verify your identity for Companies House (GOV.UK)",
+      "url": "https://www.gov.uk/guidance/verify-your-identity-for-companies-house"
+    }
+  ],
+  "updated": "2026-12-10",
+  "date": "2026-12-10",
+  "slug": "blog/companies-house-identity-verification-directors",
+  "type": "post",
+  "image": {
+    "src": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab",
+    "alt": "Low-angle view of modern glass office towers",
+    "credit": "Sean Pollock",
+    "creditUrl": "https://unsplash.com/@seanpollock"
+  },
+  "related": [
+    "company-formation",
+    "accounting",
+    "legal-services",
+    "blog/how-to-choose-an-accountant"
+  ]
+}
