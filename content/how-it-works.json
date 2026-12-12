@@ -1,5 +1,5 @@
 {
-  "updated": "2026-10-16",
+  "updated": "2026-12-12",
   "slug": "how-it-works",
   "nav": "How it works",
   "navOrder": 7,
@@ -49,6 +49,14 @@
       "html": "<ul><li><strong>Credentials:</strong> check professional registers. Each service guide lists the main bodies by country.</li><li><strong>Insurance:</strong> professional indemnity (also called errors and omissions) cover for advice-based services.</li><li><strong>References:</strong> speak to two or three clients similar to you.</li><li><strong>Contract:</strong> scope, deliverables, fees, payment terms, ownership of work, confidentiality, data protection and how either side can end it.</li></ul><p>Our sister site <a href=\"https://domcominsure.shmor.ai/\">DomComInsure</a> explains business and professional indemnity insurance.</p>"
     },
     {
+      "h2": "How to compare quotes like for like",
+      "html": "<p>Quotes only help if they describe the same job. Before you compare prices, ask each provider to confirm:</p><ul><li><strong>Scope:</strong> what is included, what counts as an extra, and what you have to supply (documents, access, content).</li><li><strong>Pricing model:</strong> fixed fee, hourly rate or monthly retainer, and whether expenses, tax and currency conversion are on top. Our guide to <a href=\"/blog/fixed-fee-hourly-or-retainer/\">fixed fee, hourly or retainer</a> explains the trade-offs.</li><li><strong>Timeline:</strong> start date, key milestones and what happens if either side is late.</li><li><strong>Who does the work:</strong> the named person or team, and whether any of it is subcontracted.</li><li><strong>Ending the agreement:</strong> notice periods and what you keep if you stop, including files, accounts and logins.</li></ul><p>A short written project brief makes this far easier; the free <a href=\"/free-tools/project-brief-builder/\">project brief builder</a> turns your answers into a document you can send to every provider.</p>"
+    },
+    {
+      "h2": "Hiring across borders: contract, currency and time zone",
+      "html": "<p>One of the benefits of a global marketplace is a wider choice of professionals, but it adds a few things to agree up front. Decide which country's law governs the contract and where disputes would be handled, the currency of the invoice and who bears exchange-rate changes, and how you will meet during the working day if you are in different time zones. If personal data will be shared, see our guide to <a href=\"/blog/gdpr-when-outsourcing/\">GDPR when outsourcing</a>. For tax and employment status questions, see <a href=\"/blog/contractor-or-employee-ir35-irs/\">contractor or employee</a>, and take advice from a qualified professional in the relevant country.</p>"
+    },
+    {
       "h2": "Our role",
       "html": "<p>ProSourced doesn’t employ, endorse or vet individual professionals, and we’re not a party to any agreement you make. Some links are referral links: partner platforms may pay us a fee when we introduce you, at no extra cost to you. <a href=\"https://shmor.ai/affiliate-disclosure/\">How we make money</a>.</p>"
     }
@@ -61,6 +69,18 @@
     {
       "q": "How many quotes should I get?",
       "a": "Two or three is a good rule of thumb for most projects. It’s enough to compare without taking too much of your time."
+    },
+    {
+      "q": "What should I include in a request for quotes?",
+      "a": "Describe the outcome you want, your deadline, your budget range if you have one, any systems or tools involved, and the country or region you are in. The more specific the brief, the more comparable the quotes will be."
+    },
+    {
+      "q": "Can I hire a professional from another country?",
+      "a": "Often yes, but check that they can do the work lawfully for your situation and agree the contract law, currency, invoicing and data-protection terms in writing first. Regulated services, such as legal or tax advice, may need someone registered in the relevant country."
+    },
+    {
+      "q": "What if I am unhappy with the work?",
+      "a": "Raise it in writing with the provider first and refer to the scope and deliverables you agreed. ProSourced is not a party to your agreement, so keep the contract and messages in case you need to take it further through the provider's complaints process or a professional body."
     }
   ],
   "related": [
